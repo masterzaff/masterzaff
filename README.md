@@ -15,7 +15,7 @@
 - **Programming**: Python, C++, Node.js, a bit of everything
 
 ### 🌱 Currently
-- Surviving my first semester at ITS 💀
+- Surviving my third semester at ITS 💀
 - Joining competitions
 - Building up my GitHub with academic + personal projects
 - Locking in productivity, scholarships, and future research roles
